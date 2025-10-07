@@ -1,0 +1,9 @@
+#pedir frase
+frase = input("dime una frase: ")
+print(frase)
+lista_frase = frase.split(" ")
+print(lista_frase)
+lista_invertida=reversed(lista_frase)
+print(lista_invertida)  
+frase_invertida = " ".join(lista_invertida)
+print(frase_invertida)  
